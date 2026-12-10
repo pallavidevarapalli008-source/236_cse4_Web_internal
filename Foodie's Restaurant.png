@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<!-- saved from url=(0081)file:///C:/Users/palla/OneDrive/Desktop/WEB%20LAB/WEB%20LAB/mini_project_444.html -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <title>Foodie's Restaurant</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #fffaf0;
+        }
+
+        /* Navigation Bar */
+        header {
+            background-color: #29211e;
+            color: white;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            color: #ffb347;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            color: #ffb347;
+        }
+
+        /* Home Section */
+        .hero {
+            height: 400px;
+            background: linear-gradient(
+                rgba(0,0,0,0.5),
+                rgba(0,0,0,0.5)
+            ),
+            url("https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1400&q=80");
+
+            background-size: cover;
+            background-position: center;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+        }
+
+        .hero-content h2 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .hero-content p {
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            background-color: #ff8c00;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .btn:hover {
+            background-color: #e66b00;
+        }
+
+        /* About Section */
+        .about {
+            text-align: center;
+            padding: 45px 20px;
+        }
+
+        .about h2,
+        .menu h2,
+        .offers h2,
+        .contact h2 {
+            color: #a63d00;
+            margin-bottom: 20px;
+            font-size: 30px;
+        }
+
+        .about p {
+            max-width: 700px;
+            margin: auto;
+            line-height: 1.7;
+        }
+
+        /* Menu Section */
+        .menu {
+            padding: 40px 50px;
+            text-align: center;
+        }
+
+        .food-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .food-card {
+            background-color: white;
+            width: 250px;
+            padding: 15px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            transition: 0.3s;
+        }
+
+        .food-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .food-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            display: block;
+            border-radius: 10px;
+        }
+
+        .food-card h3 {
+            margin: 12px 0;
+            color: #333;
+        }
+
+        .food-card p {
+            color: #666;
+            margin-bottom: 10px;
+        }
+
+        .food-card h4 {
+            color: #e66b00;
+            margin-bottom: 12px;
+        }
+
+        .food-card button {
+            background-color: #e66b00;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .food-card button:hover {
+            background-color: #29211e;
+        }
+
+        /* Offers Section */
+        .offers {
+            background-color: #ffe0b2;
+            text-align: center;
+            padding: 45px 20px;
+        }
+
+        .offers p {
+            margin: 10px;
+            font-size: 18px;
+        }
+
+        /* Contact Section */
+        .contact {
+            text-align: center;
+            padding: 40px 20px;
+            line-height: 2;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #29211e;
+            color: white;
+            text-align: center;
+            padding: 18px;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 8px;
+                display: inline-block;
+            }
+
+            .hero-content h2 {
+                font-size: 30px;
+            }
+
+            .menu {
+                padding: 30px 15px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <h1>Foodie's Restaurant</h1>
+
+        <nav>
+            <a href="file:///C:/Users/palla/OneDrive/Desktop/WEB%20LAB/WEB%20LAB/mini_project_444.html#home">Home</a>
+            <a href="file:///C:/Users/palla/OneDrive/Desktop/WEB%20LAB/WEB%20LAB/mini_project_444.html#about">About</a>
+            <a href="file:///C:/Users/palla/OneDrive/Desktop/WEB%20LAB/WEB%20LAB/mini_project_444.html#menu">Menu</a>
+            <a href="file:///C:/Users/palla/OneDrive/Desktop/WEB%20LAB/WEB%20LAB/mini_project_444.html#offers">Offers</a>
+            <a href="file:///C:/Users/palla/OneDrive/Desktop/WEB%20LAB/WEB%20LAB/mini_project_444.html#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h2>Delicious Food, Happy Mood!</h2>
+            <p>Enjoy the taste of delicious and freshly prepared food.</p>
+            <a href="file:///C:/Users/palla/OneDrive/Desktop/WEB%20LAB/WEB%20LAB/mini_project_444.html#menu" class="btn">Explore Menu</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <h2>About Our Restaurant</h2>
+        <p>
+            Welcome to Foodie's Restaurant! We serve delicious,
+            fresh and hygienic food prepared with love.
+            Experience amazing flavours with us.
+        </p>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <h2>Our Popular Menu</h2>
+
+        <div class="food-container">
+
+            <!-- Cheese Burger -->
+            <div class="food-card">
+                <img src="./Foodie's Restaurant_files/photo-1571091718767-18b5b1457add" alt="Cheese Burger">
+                <h3>Cheese Burger</h3>
+                <p>Delicious cheesy burger.</p>
+                <h4>₹149</h4>
+                <button>Order Now</button>
+            </div>
+
+            <!-- Italian Pizza -->
+            <div class="food-card">
+                <img src="./Foodie's Restaurant_files/photo-1513104890138-7c749659a591" alt="Italian Pizza">
+                <h3>Italian Pizza</h3>
+                <p>Fresh and cheesy pizza.</p>
+                <h4>₹249</h4>
+                <button>Order Now</button>
+            </div>
+
+            <!-- Hakka Noodles -->
+            <div class="food-card">
+                <img src="./Foodie's Restaurant_files/photo-1585032226651-759b368d7246" alt="Hakka Noodles">
+                <h3>Hakka Noodles</h3>
+                <p>Hot and spicy noodles.</p>
+                <h4>₹129</h4>
+                <button>Order Now</button>
+            </div>
+
+            <!-- Chicken Biryani -->
+            <div class="food-card">
+                <img src="./Foodie's Restaurant_files/photo-1589302168068-964664d93dc0" alt="Chicken Biryani">
+                <h3>Chicken Biryani</h3>
+                <p>Authentic aromatic biryani.</p>
+                <h4>₹199</h4>
+                <button>Order Now</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Offers Section -->
+    <section class="offers" id="offers">
+        <h2>Special Offers!</h2>
+        <p>Get 20% OFF on your first order.</p>
+        <p>Enjoy delicious food at amazing prices!</p>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2>Contact Us</h2>
+        <p>Address: Vijayawada, Andhra Pradesh</p>
+        <p>Phone: +91 98765 43210</p>
+        <p>Email: foodies@gmail.com</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Foodie's Restaurant | All Rights Reserved</p>
+    </footer>
+
+
+
+</body></html>
